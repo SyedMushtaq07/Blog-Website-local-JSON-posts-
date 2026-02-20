@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Journal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <button class="nav-cat" data-cat="all">All</button>
+        <button class="nav-cat" data-cat="Philosophy">Philosophy</button>
+        <button class="nav-cat" data-cat="Design">Design</button>
+        <button class="nav-cat" data-cat="Culture">Culture</button>
+        <button class="nav-cat" data-cat="Photography">Photography</button>
+        <button class="nav-cat" data-cat="Food">Food</button>
+        <button class="nav-cat" data-cat="Work">Work</button>
+      </div>
+      <a class="nav-logo" href="#" onclick="goHome()">The Journal</a>
+      <div class="nav-right">
+        <div class="search-wrap">
+          <input type="text" class="search-input" id="searchInput" placeholder="Search…" />
+          <span class="search-icon">⌕</span>
+        </div>
+      </div>
+    </div>
+    <div class="nav-rule"></div>
+  </nav>
+
+  <!-- APP -->
+  <div id="app">
+
+    <!-- HOME PAGE -->
+    <div id="page-home">
+
+      <!-- MASTHEAD -->
+      <div class="masthead">
+        <div class="masthead-date" id="mastheadDate"></div>
+        <h1 class="masthead-title">The Journal</h1>
+        <p class="masthead-tagline">Essays, ideas, and observations on how we live</p>
+        <div class="masthead-rule">
+          <span></span><span class="diamond">◆</span><span></span>
+        </div>
+      </div>
+
+      <!-- FEATURED LAYOUT -->
+      <div class="featured-layout" id="featuredLayout"></div>
+
+      <!-- DIVIDER -->
+      <div class="section-divider">
+        <span class="sd-line"></span>
+        <span class="sd-text">Latest Stories</span>
+        <span class="sd-line"></span>
+      </div>
+
+      <!-- POSTS GRID -->
+      <div class="posts-section">
+        <div class="posts-list" id="postsList"></div>
+        <aside class="sidebar" id="sidebar"></aside>
+      </div>
+
+    </div>
+
+    <!-- POST PAGE -->
+    <div id="page-post" style="display:none">
+      <div class="post-layout" id="postLayout"></div>
+    </div>
+
+    <!-- SEARCH / FILTER RESULTS -->
+    <div id="page-results" style="display:none">
+      <div class="results-header">
+        <h2 class="results-title" id="resultsTitle"></h2>
+        <button class="back-link" onclick="goHome()">← Back to Home</button>
+      </div>
+      <div class="results-grid" id="resultsGrid"></div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">The Journal</div>
+      <p class="footer-tagline">Essays, ideas, and observations on how we live</p>
+      <div class="footer-cats" id="footerCats"></div>
+      <div class="footer-rule"></div>
+      <p class="footer-copy">© 2025 The Journal. All essays are original works of their authors.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
